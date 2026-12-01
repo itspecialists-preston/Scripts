@@ -188,11 +188,10 @@ $StandardApps = @(
     'Oracle.JavaRuntimeEnvironment'   # Java 8 JRE (was jre8)
     '7zip.7zip'
     'VideoLAN.VLC'
+    'Malwarebytes.AdwCleaner'
 )
 foreach ($App in $StandardApps) { Install-WingetApp $App }
 
-#SpyBot - VERIFY THE ID FIRST. Run: winget search spybot
-Install-WingetApp 'SaferNetworking.SpybotAntiBeacon'
 
 #.NET Framework 4.8 ships with Windows 10 1903+ and Windows 11.
 #Uncomment only if you confirm an older PC needs it. Run: winget search "NET Framework"
