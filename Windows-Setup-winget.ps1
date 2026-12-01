@@ -131,6 +131,7 @@ $LockMinutes   = Get-Minutes -Prompt 'How many minutes of inactivity before the 
 ######################POWER AND LOCK SETTINGS############################
 # AC power (plugged in): never sleep or hibernate.
 Write-Host 'Setting power options...' -ForegroundColor Cyan
+powercfg /change monitor-timeout-ac $LockMinutes
 powercfg /change standby-timeout-ac 0
 powercfg /change hibernate-timeout-ac 0
 
